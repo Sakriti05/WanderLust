@@ -1,0 +1,100 @@
+/* body {
+    background-color: rgb(142, 125, 159);
+} */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+.navbar {
+    height:5rem;
+     background-color: white;
+}
+
+.fa-compass{
+    color: rgb(237, 22, 22);
+    font-size: 2rem;
+}
+
+.nav-link {
+   color: rgb(11, 7, 7) !important;
+  
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: black;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-links{
+    width: 100%;
+    vertical-align: middle;
+}
+
+.f-info-socials{
+    width: 100%;
+    margin-right: 2rem;
+}
+
+.f-info-socials i{
+    margin-right: 1rem;
+    font-size: 1.5rem;
+    vertical-align: middle;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    display: flex;
+    background-color: azure;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+.card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0% !important;
+}
+
+.card-text p {
+    font-weight: 400 !important;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card:hover .card-img-overlay {
+    background-color: white;
+    opacity: 0.2;
+   
+}
+
+.btns{
+    display: flex;
+    gap: 1rem;
+}
